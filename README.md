@@ -1,22 +1,20 @@
-<h1 align="center">Hi 👋, I'm Cal</h1>
-<h3 align="center">I'm a computer science at Bowdoin College and an aspiring Software Engineer</h3>
+# Cal Thompson
 
-- 🔭 I’m currently working on [The Gail Thompson Foundation](https://gailthompsonfoundation.com/)
+I build fast software and check that it is right. I study computer science and math at Bowdoin College and join IBM as a software developer in August 2027.
 
-- 🌱 I’m currently studying for **Technical Interviews**
+**[cal-thompson.com](https://www.cal-thompson.com)** | [LinkedIn](https://www.linkedin.com/in/calvin-thompson-904b88249/) | [cthompson2@bowdoin.edu](mailto:cthompson2@bowdoin.edu)
 
-- 👯 I’m looking to collaborate on **a data analysis project**
+<a href="https://www.cal-thompson.com/orderbook/"><img src="book.gif" width="100%" alt="Buy and sell orders queue at each price in my order book. The prices fall after bad news."></a>
 
-- 🤝 I’m looking for help with **React**
+This is my order book with simulated traders. [Trade in it yourself](https://www.cal-thompson.com/orderbook/): the C++ engine runs in your browser.
 
-- 📫 How to reach me **cthompson2@bowdoin.edu**
+## Projects
 
-- ⚡ Fun fact **I love Brawl Stars**
+| | What it does | Result | Built with |
+|---|---|---|---|
+| **[Order book](https://github.com/calvint18/orderbook)** | Matching engine for stock orders, with a chip design of the trading path | Filled 10,213,914 orders rebuilt from two Nasdaq days exactly as Nasdaq did | C++20, SystemVerilog |
+| **[Peer-to-peer marketplace](https://www.cal-thompson.com/work/marketplace)** | Downloads from many sellers at once and pays each one. Team of three | 36% faster than handing out chunks in turn, over 2,729 matched downloads on AWS | Python, gRPC, AWS |
+| **[Trade Management](https://www.cal-thompson.com/work/trade-management)** | Scheduling and routing for Filters Faster, the HVAC company I co-founded | Routes within 0.3% of the best possible (median, 12 stops) | TypeScript, Next.js, PostgreSQL |
+| **[Price Center](https://www.cal-thompson.com/work/price-center)** | Pricing tool that 10 managers use at Cavicchio Greenhouses | Response time cut from 9.0 to 0.4 seconds | React, C#, SQL Server |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/feed/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/feed/" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+The last three are private code, so the links go to write-ups with demos.
